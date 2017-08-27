@@ -27,8 +27,9 @@ Entretanto, muitos outros problemas envolvendo a proporção 1:1 ainda estão po
 
 Referências: 
 
-Borges, Jorge Luís. Do rigor da ciência, O Fazedor, Obras Completas II, Editora Globo, São Paulo, 1999, pág. 247.
-Eco, Umberto. Da impossibilidade de construir a carta do império em escala um por um, Diário Mínimo, Record, Rio de Janeiro, 2012, págs. 335-342.
+**Borges, Jorge Luís**. Do rigor da ciência, O Fazedor, Obras Completas II, Editora Globo, São Paulo, 1999, pág. 247.
+
+**Eco, Umberto.** Da impossibilidade de construir a carta do império em escala um por um, Diário Mínimo, Record, Rio de Janeiro, 2012, págs. 335-342.
 
 
 
