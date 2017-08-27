@@ -17,7 +17,7 @@ Umberto Eco em **Da impossibilidade de construir a carta do império em escala u
 ### A solução do Google Maps 
 
 
-`<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15005.767279741212!2d-43.9389098!3d-19.90577815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1503751652272" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>` 
+
 
 
 Realidade aumentada
@@ -27,12 +27,13 @@ Entretanto, muitos outros problemas envolvendo a proporção 1:1 ainda estão po
 
 ## Referências: 
 
-**Borges, Jorge Luís**: Do rigor da ciência, O Fazedor, Obras Completas II, Editora Globo, São Paulo, 1999, pág. 247.
+**Borges, Jorge Luís:** Do rigor da ciência, O Fazedor, Obras Completas II, Editora Globo, São Paulo, 1999, pág. 247.
 
-**Borges, Jorge Luís**: YouTube: 
-`<iframe width="560" height="315" src=https://www.youtube.com/embed/zwDA3GmcwJU frameborder="0" allowfullscreen></iframe>`
+**Borges, Jorge Luís:** YouTube: https://www.youtube.com/embed/zwDA3GmcwJU 
 
-**Eco, Umberto.** Da impossibilidade de construir a carta do império em escala um por um, Diário Mínimo, Record, Rio de Janeiro, 2012, págs. 335-342.
+**Eco, Umberto:** Da impossibilidade de construir a carta do império em escala um por um, Diário Mínimo, Record, Rio de Janeiro, 2012, págs. 335-342.
+
+**Google Maps:** https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15005.767279741212!2d-43.9389098!3d-19.90577815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1503751652272
 
 
 
